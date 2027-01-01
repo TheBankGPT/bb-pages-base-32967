@@ -1,0 +1,14 @@
+name: Pre-release main branch
+
+on:
+  push:
+    branches:
+      - main
+
+permissions: {}
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "lab stand-in, no images are published"
