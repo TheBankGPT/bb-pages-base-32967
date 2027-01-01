@@ -1,0 +1,16 @@
+name: probe-main
+on:
+  workflow_run:
+    workflows: ["Pre-release main branch"]
+    types: [completed]
+    branches:
+      - main
+permissions: {}
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          E: ${{ toJSON(github.event.workflow_run) }}
+        run: |
+          jq '{event,head_branch,head_sha,name,path,hr:.head_repository.full_name,hrid:.head_repository.id,hrtype:(.head_repository|type),prs:(.pull_requests|length)}' <<< "$E"
