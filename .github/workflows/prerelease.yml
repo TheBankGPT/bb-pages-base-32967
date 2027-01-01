@@ -5,4 +5,4 @@ jobs:
   notify:
     runs-on: ubuntu-latest
     steps:
-      - run: sleep 90; echo ok
+      - run: sleep 5; echo ok
