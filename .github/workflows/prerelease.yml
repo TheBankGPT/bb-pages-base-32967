@@ -1,14 +1,8 @@
 name: Pre-release main branch
-
-on:
-  push:
-    branches:
-      - main
-
+on: pull_request
 permissions: {}
-
 jobs:
   notify:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "lab stand-in, no images are published"
+      - run: sleep 75; echo ok

